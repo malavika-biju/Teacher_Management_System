@@ -1,0 +1,19 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+
+# Backend
+backend/vendor/
+backend/writable/*
+!backend/writable/.gitkeep
+backend/.env
+
+# OS/IDE
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
